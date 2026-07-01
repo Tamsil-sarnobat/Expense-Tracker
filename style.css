@@ -1,0 +1,108 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inputBoxes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+ol{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.expCard{
+    background-color: #d9d0b4;
+
+    line-height: 2rem;
+    min-height: 20vh;
+    min-width:20rem;
+    padding: 1rem;
+
+    border: 0.5px solid #666b5e;
+    border-radius: 1rem;
+}
+
+.inpButtons{
+    display: flex;
+    gap: 15px;
+
+}
+
+.inpButtons button{
+    background-color: #666b5e;
+    width: 4rem;
+    padding:0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.inpButtons button:hover{
+    transform: scale(0.9);
+    border: 1px solid  #879e82;
+}
+
+.header{
+    font-size: 1rem;
+    color: #7d6b57;
+}
+
+.addBtn{
+    padding: 1rem;
+    width: 6rem;
+    background-color: #d9d0b4;
+    border: 0.5px solid transparent;
+    border-radius: 1rem;
+    cursor: pointer;
+    color: #666b5e;
+    font-size: 1rem;
+}
+
+.addBtn:hover{
+    border: 0.5px solid #7d6b57;
+    transform: scale(0.9);
+}
+
+.inputBoxes{
+    width:100%;
+}
+
+.inputBoxes input{
+    min-width: 30%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    border-radius: 0.5rem;
+    border: 0.5px solid #879e82;
+    background-color: #d9d0b4;
+    color: #666b5e;
+    outline: none;    
+}
+
+
+
+
+.totalAmt{
+    padding: 1rem;
+    background-color: #879e82;
+    min-width:10rem;
+    border: 0.5px solid  #666b5e;
+    border-radius: 0.5rem;
+}
